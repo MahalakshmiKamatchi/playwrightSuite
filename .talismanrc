@@ -1,0 +1,14 @@
+fileignoreconfig:
+- filename: .env.example
+  checksum: 3a3a2279616419f622bc5e5f0a3c58b808bdaeabc05627a42a230c1956d24bca
+- filename: README.md
+  checksum: 25815708eb68ab3b988e376b5b2a73b69c7d04710ec18bb98e65b171f6b631df
+- filename: package-lock.json
+  checksum: 5e18afd737de14102663805d7073242b89e1f235da7acce6cc32682f371ba449
+- filename: src/data/testData.ts
+  checksum: 6b8a9ec035a7a6e30aefa74dffe9e7cb2c49d072cc7f4275583327f8c72eddb2
+- filename: src/pages/LoginPage.ts
+  checksum: f8d3b042536213883de18495b0874227b5b07e391a4e22012140439a76e35281
+- filename: tests/api-tests/healthcare-api.spec.ts
+  checksum: 918d19f0350231322286f50e66fbbc3953950f4a2dab54ce114164cd4ad8fc68
+version: "1.0"
